@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mental Health Companion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌸 Mental Health Companion</h1>
+
+  <!-- Mood Quotes + Songs -->
+  <h2>🌈 How are you feeling?</h2>
+  <select id="moodSelect" onchange="showMood()">
+    <option value="">-- Select Mood --</option>
+    <option value="happy">😊 Happy</option>
+    <option value="sad">😢 Sad</option>
+    <option value="stressed">😰 Stressed</option>
+    <option value="angry">😡 Angry</option>
+    <option value="calm">😌 Calm</option>
+  </select>
+  <div id="quote"></div>
+  <div id="music"></div>
+
+  <!-- Journal -->
+  <h2>💭 What makes you feel this way?</h2>
+  <textarea id="journalInput" placeholder="Write your thoughts..."></textarea><br>
+  <button onclick="saveJournal()">Save Entry</button>
+  <div id="savedJournal"></div>
+
+  <!-- Exercises -->
+  <h2>🏃 Quick Exercises</h2>
+  <div id="exerciseList"></div>
+  <div id="exerciseDetail"></div>
+  <div id="timer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
